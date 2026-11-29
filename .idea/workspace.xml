@@ -13,6 +13,65 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4569642808082888" />
+      <entry key="MS500" value="1.9921686700893781" />
+      <entry key="S2" value="2.5701662871464563" />
+      <entry key="S5" value="2.805845410342105" />
+      <entry key="S10" value="2.937261059874025" />
+      <entry key="S30" value="3.514855795890645" />
+      <entry key="S60" value="4.978174876066135" />
+      <entry key="M2" value="7.4899628219342835" />
+      <entry key="M5" value="10.628225914627121" />
+      <entry key="M10" value="12.149786048821559" />
+      <entry key="M15" value="12.726685607611246" />
+      <entry key="M30" value="13.342520710546882" />
+      <entry key="H1" value="13.66587821183194" />
+      <entry key="H2" value="13.831588927187218" />
+      <entry key="H4" value="13.945079674735554" />
+      <entry key="D1" value="33.03797230961474" />
+      <entry key="W1" value="73.50260906564357" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3976132359820157" />
+      <entry key="MS500" value="1.9754785531871986" />
+      <entry key="S2" value="2.564616888979092" />
+      <entry key="S5" value="2.80339791595025" />
+      <entry key="S10" value="2.935963272582367" />
+      <entry key="S30" value="3.5141389319681626" />
+      <entry key="S60" value="4.977028033734648" />
+      <entry key="M2" value="7.488538547617368" />
+      <entry key="M5" value="10.627185515944328" />
+      <entry key="M10" value="12.149146538497597" />
+      <entry key="M15" value="12.72622866242356" />
+      <entry key="M30" value="13.342275781882803" />
+      <entry key="H1" value="13.66575140364876" />
+      <entry key="H2" value="13.831524407083785" />
+      <entry key="H4" value="13.945047084117725" />
+      <entry key="D1" value="33.03796307031984" />
+      <entry key="W1" value="73.50260668747204" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
@@ -31,11 +90,13 @@
     "javascript.preferred.runtime.type.id": "node",
     "last_opened_file_path": "/Users/matthieu/Works/javascript/video-segmenter-dashboard",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "/Applications/WebStorm.app/Contents/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "ts.external.directory.path": "/usr/local/lib/node_modules/typescript/lib",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -59,7 +120,7 @@
       <option name="presentableId" value="Default" />
       <updated>1763677024532</updated>
       <workItem from="1763677025934" duration="4234000" />
-      <workItem from="1795627772803" duration="3590000" />
+      <workItem from="1795627772803" duration="11381000" />
     </task>
     <servers />
   </component>
