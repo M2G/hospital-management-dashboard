@@ -1,0 +1,91 @@
+// ==========================================================================
+// ALT ECO
+// ==========================================================================
+//@import './typography/fonts';
+
+// Settings
+// ==========================================================================
+@import './variables';
+
+// Functions
+// ==========================================================================
+@import './function/strip-unit';
+@import './function/em';
+@import './function/rem';
+
+// Mixins
+// ==========================================================================
+//@import './mixin/triangle';
+
+// Utilities
+// ==========================================================================
+@import './tool/clearfix';
+@import './tool/media-queries';
+// @import './tool/font-face';
+// @import './tool/hidden';
+// @import './tool/inline-list';
+// @import './tool/align';
+
+// Base
+// ==========================================================================
+// @import './base/reset';
+// @import './base/responsiveness';
+// @import './base/box-sizing';
+// @import './base/typography';
+// @import './base/tables';
+// @import './base/forms';
+// @import './base/lazyloading';
+
+
+// Libs
+// ==========================================================================
+
+// Prefix for :root CSS variables
+
+$variable-prefix:             bs- !default; // Deprecated in v5.2.0 for the shorter `$prefix`
+$prefix:                      $variable-prefix !default;
+$enable-grid-classes:         true !default;
+$enable-cssgrid:              false !default;
+
+// scss-docs-start grid-breakpoints
+$grid-breakpoints: (
+        xs: 0,
+        sm: 576px,
+        md: 768px,
+        lg: 992px,
+        xl: 1200px,
+        xxl: 1400px
+) !default;
+
+// scss-docs-end grid-breakpoints
+$grid-columns:      12 !default;
+$grid-row-columns:  6 !default;
+$grid-gutter-width: 1.5rem !default;
+$gutters: (0: 0, 1: .25rem, 2: .5rem, 3: 1rem, 4: 1.5rem, 5: 3rem) !default;
+
+@import '../../node_modules/bootstrap/scss/vendor/rfs';
+@import '../../node_modules/bootstrap/scss/mixins/breakpoints';
+@import '../../node_modules/bootstrap/scss/mixins/grid';
+@import '../../node_modules/bootstrap/scss/grid';
+
+$container-padding-x: $grid-gutter-width !default;
+@import '../../node_modules/bootstrap/scss/mixins/container';
+
+
+// Custom
+// ==========================================================================
+// @import './typography/custom';
+
+// Objects
+// ==========================================================================
+@import './object/zone';
+@import './object/grid';
+@import './object/columns';
+// @import './object/teaser';
+// @import './object/page';
+// @import './object/infos';
+// @import './object/head';
+// @import './object/teaser-triptych';
+// @import './object/layout-media';
+// @import './object/island';
+// @import './object/fullscreen';

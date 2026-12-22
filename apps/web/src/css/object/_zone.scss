@@ -1,0 +1,89 @@
+// ==========================================================================
+// ZONE
+// ==========================================================================
+
+.o-zone {
+  @include clearfix();
+
+  background-color: $_color-grey-light;
+
+  &__head {
+    @include bp(medium) {
+      font-size: 1em;
+
+      padding-top: _em(20px);
+      padding-bottom: _em(20px);
+    }
+
+    position: relative;
+
+    padding-top: _em(20px);
+    padding-bottom: _em(20px);
+
+    &::before {
+      @include bp(medium) {
+        height: _rem(30px);
+      }
+
+      top: 0;
+      left: 0;
+
+      display: block;
+
+      width: 100%;
+      height: _rem(30px);
+
+      content: '';
+
+      background-color: currentColor;
+      // background-image: url('../img/zone-head-background.svg');
+      background-repeat: repeat-x;
+      background-size: auto 100%;
+    }
+
+    .o-zone &__title {
+      @include bp(medium) {
+        font-size: _em(49px);
+
+        padding-left: 0;
+      }
+
+      font-family: $_base-font-family-headings;
+      font-size: _em(34px);
+      font-weight: 800;
+
+      margin-top: .5em;
+      padding: 0;
+      padding-left: .25em;
+
+      text-transform: uppercase;
+
+      color: inherit;
+
+      a {
+        color: inherit;
+      }
+    }
+  }
+
+  .o-zone__subhead {
+    @include bp(small) {
+      font-size: 1em;
+
+      padding-top: .5em;
+      padding-bottom: 1em;
+    }
+
+    font-size: .85em;
+
+    padding-top: 1em;
+  }
+
+  &-darkened {
+    background-color: $_color-grey-dark;
+
+    .o-grid {
+      background-color: $_color-grey-dark;
+    }
+  }
+}

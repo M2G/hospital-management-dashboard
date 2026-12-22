@@ -1,0 +1,42 @@
+// ==========================================================================
+// LAZYLOADING
+// ==========================================================================
+
+img[data-sizes="auto"] {
+  transition: all ease .45s;
+  display: block;
+  width: 100%;
+
+  &.blur {
+    filter: blur(5px);
+    position: relative;
+  }
+
+  &.lazyloaded.blur {
+    filter: blur(0);
+  }
+}
+
+img {
+  position: relative;
+  min-height: 20px;
+
+  &::before {
+    font-size: 12px;
+    display: block;
+    position: absolute;
+    background-color: lighten($_color-grey-light,8%);
+    content: "Désolé, cette image est inaccessible. ";
+    line-height: 1;
+    width: 100%;
+    text-align: center;
+    color: darken($_color-grey, 15%);
+    border: 1px dashed darken($_color-grey-light, 2%);
+    left: 0;
+    top: 0;
+    height: 100%;
+    padding: 10px;
+    min-width: 200px;
+    vertical-align: middle;
+  }
+}
