@@ -1,6 +1,7 @@
 import { defineConfig } from "@rsbuild/core";
 import { pluginReact } from "@rsbuild/plugin-react";
 import { pluginSass } from '@rsbuild/plugin-sass';
+import { pluginTailwindcss } from "@rsbuild/plugin-tailwindcss";
 
 export default defineConfig({
   html: {
@@ -12,6 +13,7 @@ export default defineConfig({
       sassLoaderOptions: {
         implementation: require.resolve("sass"),
       },
-    })
+    }),
+    pluginTailwindcss(),
   ],
 });
