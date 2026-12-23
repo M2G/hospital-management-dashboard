@@ -81,11 +81,7 @@ $container-padding-x: $grid-gutter-width !default;
 @import './object/zone';
 @import './object/grid';
 @import './object/columns';
-// @import './object/teaser';
-// @import './object/page';
-// @import './object/infos';
-// @import './object/head';
-// @import './object/teaser-triptych';
-// @import './object/layout-media';
-// @import './object/island';
-// @import './object/fullscreen';
+
+// Components
+// ==========================================================================
+@import './component/upload';

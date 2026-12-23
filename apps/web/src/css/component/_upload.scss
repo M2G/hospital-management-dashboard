@@ -1,0 +1,37 @@
+// ==========================================================================
+// UPLOAD
+// ==========================================================================
+
+// Pas de reset dans app.scss : on neutralise la marge par defaut du body
+body {
+  margin: 0;
+}
+
+// Centre le bloc au milieu de la page
+.c-upload {
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.c-upload__grid {
+  width: 100%;
+}
+
+// Centre la colonne dans la ligne de la grille
+.c-upload__row {
+  justify-content: center;
+}
+
+.c-upload__box {
+  padding: 2rem;
+
+  text-align: center;
+
+  border: 2px dashed $_color-grey;
+  background-color: $_color-white;
+}
+
+.c-upload__info {
+  margin-top: 1rem;
+}
