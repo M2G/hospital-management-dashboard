@@ -2,6 +2,15 @@ import { type ChangeEvent, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./tailwind.css";
 import "./css/app.scss";
+import { buttonVariants } from "@/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 const App = () => {
   const [file, setFile] = useState<File | null>(null);
@@ -22,24 +31,29 @@ const App = () => {
       <div className="o-grid c-upload__grid">
         <div className="o-grid__row c-upload__row">
           <div className="o-col--half">
-            <div className="c-upload__box">
-              <input type="file" onChange={onChange} />
-
-              {file && url && (
-                <>
+            <Card>
+              <CardHeader>
+                <CardTitle>Upload</CardTitle>
+                <CardDescription>
+                  Choisis un fichier, tu pourras le retelecharger.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <input type="file" onChange={onChange} />
+                {file && (
                   <p className="c-upload__info">
                     {file.name} ({Math.round(file.size / 1024)} Ko)
                   </p>
-                  <a
-                    className="mt-4 inline-block font-bold underline"
-                    href={url}
-                    download={file.name}
-                  >
+                )}
+              </CardContent>
+              {file && url && (
+                <CardFooter>
+                  <a className={buttonVariants()} href={url} download={file.name}>
                     Telecharger
                   </a>
-                </>
+                </CardFooter>
               )}
-            </div>
+            </Card>
           </div>
         </div>
       </div>
