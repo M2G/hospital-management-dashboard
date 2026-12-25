@@ -16,4 +16,13 @@ export default defineConfig({
     }),
     pluginTailwindcss(),
   ],
+  server: {
+    proxy: {
+      // /api/jobs -> http://localhost:8181/jobs (video-orchestrator)
+      "/api": {
+        target: "http://localhost:8181",
+        pathRewrite: { "^/api": "" },
+      },
+    },
+  },
 });
